@@ -16,7 +16,7 @@ from train import CHECKPOINTS, MODELS, RESULTS
 def classifier_answers(train_pairs, test_pairs):
     """Choose one of the known answers with TF-IDF and logistic regression."""
     classifier = make_pipeline(TfidfVectorizer(ngram_range=(1, 2), token_pattern=r"\S+"),
-                               LogisticRegression(C=20, max_iter=500))
+                               LogisticRegression(alpha=0.05, max_iter=500))
     classifier.fit([" ".join(q) for q, _ in train_pairs],
                    [join_answer(a) for _, a in train_pairs])
     return list(classifier.predict([" ".join(q) for q, _ in test_pairs]))
