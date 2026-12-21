@@ -29,17 +29,12 @@ Bot: Disculpa.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q["Message"] --> F{"Crisis?"}
     F -- "yes" --> H["Fixed help text"]
-    F -- "no" --> E["Encoder LSTM"]
-    E -- "final memory" --> D["Decoder LSTM"]
-    E -. "one output per word" .-> A["Attention (optional)"]
-    D -.-> A
-    A -.-> S["Softmax"]
-    D --> S
-    S -- "next token" --> D
-    S --> R["Answer"]
+    F -- "no" --> E["Encoder LSTM<br/>reads the question"]
+    E -- "summary" --> D["Decoder LSTM<br/>writes one token at a time"]
+    D --> R["Answer"]
 ```
 
 1. **Encoder.** An LSTM reads the question and summarizes it in its final memory.
