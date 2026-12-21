@@ -14,18 +14,11 @@ The project also asks two questions: **does attention help here**, and **does a 
 
 ## Demo
 
-A real conversation, including its mistakes:
+![Chatbot demo](docs/demo.gif)
+
+It also makes mistakes, especially outside small talk:
 
 ```
-Tú:  hola
-Bot: Hola.
-
-Tú:  cuantos años tienes?
-Bot: No tengo edad, los bots no cumplimos años.
-
-Tú:  como te llamas
-Bot: No tengo nombre.
-
 Tú:  eres una ia?
 Bot: El mundo de la tecnología es fascinante.
 
