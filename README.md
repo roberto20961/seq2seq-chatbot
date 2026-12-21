@@ -93,6 +93,7 @@ To chat with the attention model, use `python src/chat.py --model attention_42`.
 
 ```
 ├── data/              dataset and its license
+├── docs/              demo GIF
 ├── results/           metrics, training history, errors and plot
 └── src/
     ├── data.py        cleaning, split, vocabulary and sequences
