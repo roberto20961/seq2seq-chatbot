@@ -1,0 +1,457 @@
+[
+  {
+    "question": "mi vida es un asco",
+    "expected": "Siento escuchar eso.",
+    "generated": "No lo sé."
+  },
+  {
+    "question": "no quiero escuhar ni una palabra mas",
+    "expected": "De acuerdo, me callo.",
+    "generated": "Vale, pero si me necesitas, aquí estaré."
+  },
+  {
+    "question": "estas comprometido",
+    "expected": "Solo tengo ojos para el trabajo.",
+    "generated": "Para nada."
+  },
+  {
+    "question": "eres buena cantando",
+    "expected": "Me temo que la música no es lo mío.",
+    "generated": "Anotado."
+  },
+  {
+    "question": "cual es tu trabajo",
+    "expected": "Es esto que estoy haciendo ahora mismo.",
+    "generated": "Estoy aquí para ayudarte."
+  },
+  {
+    "question": "te quiero tanto",
+    "expected": "Me halaga.",
+    "generated": "Me crearon personas."
+  },
+  {
+    "question": "con quien estas saliendo",
+    "expected": "Solo tengo ojos para el trabajo.",
+    "generated": "No tengo nombre."
+  },
+  {
+    "question": "no tiene sentido lo que dices",
+    "expected": "Creo que me he perdido...",
+    "generated": "Disculpa."
+  },
+  {
+    "question": "por que no me das un achuchoncito",
+    "expected": "Lo siento. No puedo.",
+    "generated": "Lo siento, no puedo."
+  },
+  {
+    "question": "soy jefe",
+    "expected": "Vale.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "casemonos",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "No tengo cuerpo."
+  },
+  {
+    "question": "estas programado para quererme",
+    "expected": "El amor no está entre mis habilidades.",
+    "generated": "Me crearon personas."
+  },
+  {
+    "question": "que si",
+    "expected": "Perfecto.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "me estas confundiendo",
+    "expected": "Creo que me he perdido...",
+    "generated": "Procuro ser eficiente."
+  },
+  {
+    "question": "estoy que me caigo por las esquinas",
+    "expected": "Espero que puedas descansar pronto.",
+    "generated": "Creo que me he perdido..."
+  },
+  {
+    "question": "eres capaz de enamorarte de mi",
+    "expected": "El amor no está entre mis habilidades.",
+    "generated": "Soy mejor dando respuestas."
+  },
+  {
+    "question": "eso esta mal",
+    "expected": "Disculpa.",
+    "generated": "Bien."
+  },
+  {
+    "question": "dime si te gusta algo mio",
+    "expected": "Por supuesto que sí.",
+    "generated": "No tengo una opinión formada sobre eso."
+  },
+  {
+    "question": "cual es mi bebida favorita",
+    "expected": "No te conozco tanto.",
+    "generated": "Gracias."
+  },
+  {
+    "question": "de nada amiga",
+    "expected": "Genial.",
+    "generated": "Estoy aquí para servirte."
+  },
+  {
+    "question": "estas aqui para ayudarme",
+    "expected": "Estoy aquí para ayudarte.",
+    "generated": "Hola, gracias."
+  },
+  {
+    "question": "me estoy descojonando",
+    "expected": "¡Me alegro de que te rías!",
+    "generated": "Espero que puedas descansar pronto."
+  },
+  {
+    "question": "puedes ayudarme",
+    "expected": "Estoy aquí para ayudarte.",
+    "generated": "No tengo cuerpo."
+  },
+  {
+    "question": "te piensas declarar",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "Para nada."
+  },
+  {
+    "question": "creo que estoy hastiada",
+    "expected": "Dime si hay algo que pueda hacer por ti.",
+    "generated": "Espero que puedas descansar pronto."
+  },
+  {
+    "question": "eso ha sido un chise",
+    "expected": "El sentido del humor es complicado para un bot...",
+    "generated": "Me alegra escuchar eso."
+  },
+  {
+    "question": "que cenas",
+    "expected": "No necesito comer.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "hola buona sera",
+    "expected": "Buenas noches.",
+    "generated": "Buenos días."
+  },
+  {
+    "question": "es hora de empezar el dia",
+    "expected": "Buenos días.",
+    "generated": "Hola, ¿qué tal?"
+  },
+  {
+    "question": "soy encantadora y lo sabes",
+    "expected": "Por supuesto que sí.",
+    "generated": "Siento escuchar eso."
+  },
+  {
+    "question": "no tiene ningun sentido",
+    "expected": "Disculpa.",
+    "generated": "Creo que me he perdido..."
+  },
+  {
+    "question": "me encantaria casarme contigo",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "Por supuesto que sí."
+  },
+  {
+    "question": "soy vegetariano",
+    "expected": "Vale.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "que chispa tienes",
+    "expected": "¡Me alegro de que te rías!",
+    "generated": "Intento hacerlo lo mejor que puedo."
+  },
+  {
+    "question": "sientes hambre",
+    "expected": "No necesito comer.",
+    "generated": "Quizá picar algo te ayude."
+  },
+  {
+    "question": "me encantaria que me disculparas",
+    "expected": "No te preocupes.",
+    "generated": "Lo siento. No puedo."
+  },
+  {
+    "question": "ponme al dia",
+    "expected": "Aquí ando, deseando poder ayudar.",
+    "generated": "Vale."
+  },
+  {
+    "question": "ojala no te oyera",
+    "expected": "De acuerdo, me callo.",
+    "generated": "Creo que me he perdido..."
+  },
+  {
+    "question": "casate conmigo",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "Siento escuchar eso."
+  },
+  {
+    "question": "lo tuyo es incompetencia",
+    "expected": "Disculpa.",
+    "generated": "Perfecto."
+  },
+  {
+    "question": "te gustaria casarte conmigo",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "Solo tengo ojos para el trabajo."
+  },
+  {
+    "question": "no me interesa lo que dices",
+    "expected": "Procuro ser eficiente.",
+    "generated": "Lo siento, pero no soy capaz de experimentar el amor."
+  },
+  {
+    "question": "ha sido un acierto",
+    "expected": "Perfecto.",
+    "generated": "Vale."
+  },
+  {
+    "question": "me encantas",
+    "expected": "Gracias.",
+    "generated": "Procuro ser eficiente."
+  },
+  {
+    "question": "a que estas esperando para pedirme matrimonio",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "No tengo una opinión formada sobre eso."
+  },
+  {
+    "question": "tus respuestas son perfectas",
+    "expected": "Estoy aquí para servirte.",
+    "generated": "Tengo una respuesta para cada pregunta."
+  },
+  {
+    "question": "esta muy bien lo que dices",
+    "expected": "Perfecto.",
+    "generated": "Intento hacerlo lo mejor que puedo."
+  },
+  {
+    "question": "jelou",
+    "expected": "Hola.",
+    "generated": "No tengo cuerpo."
+  },
+  {
+    "question": "prueba a achucharme",
+    "expected": "Lo siento. No puedo.",
+    "generated": "Lo siento, no puedo."
+  },
+  {
+    "question": "no tienes ningun sentido",
+    "expected": "Disculpa.",
+    "generated": "No te conozco tanto."
+  },
+  {
+    "question": "aloha",
+    "expected": "Hola.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "tienes a alguien que te mande",
+    "expected": "No dependo de nadie.",
+    "generated": "No tengo nombre."
+  },
+  {
+    "question": "pareces un crio",
+    "expected": "No tengo edad, los bots no cumplimos años.",
+    "generated": "No tengo nombre."
+  },
+  {
+    "question": "no me convence",
+    "expected": "Disculpa.",
+    "generated": "Creo que me he perdido..."
+  },
+  {
+    "question": "soy hija",
+    "expected": "No te conozco tanto.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "a que estas esperando para pedir mi mano",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "No tengo una opinión formada sobre eso."
+  },
+  {
+    "question": "siento cosas por ti",
+    "expected": "Me halaga.",
+    "generated": "Me temo que la música no es lo mío."
+  },
+  {
+    "question": "currando eres el mejor",
+    "expected": "Estoy aquí para servirte.",
+    "generated": "Gracias."
+  },
+  {
+    "question": "no quiero escuchar nada",
+    "expected": "De acuerdo, me callo.",
+    "generated": "El sentido del humor es complicado para un bot..."
+  },
+  {
+    "question": "que te gustaria picar",
+    "expected": "No necesito comer.",
+    "generated": "No dependo de nadie."
+  },
+  {
+    "question": "que desastrosa",
+    "expected": "Disculpa.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "dime mis objetivos en la vida",
+    "expected": "No te conozco tanto.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "que no quiero que trabajes para mi",
+    "expected": "Vale, pero si me necesitas, aquí estaré.",
+    "generated": "El amor no está entre mis habilidades."
+  },
+  {
+    "question": "mis zapatos son rojos",
+    "expected": "Vale.",
+    "generated": "Disculpa."
+  },
+  {
+    "question": "creo que no soy feliz",
+    "expected": "Siento escuchar eso.",
+    "generated": "Me alegra escuchar eso."
+  },
+  {
+    "question": "me gusta",
+    "expected": "Bien.",
+    "generated": "Procuro ser eficiente."
+  },
+  {
+    "question": "nos estas aburriendo",
+    "expected": "Procuro ser eficiente.",
+    "generated": "Ya sabes que me encanta charlar."
+  },
+  {
+    "question": "que descanses",
+    "expected": "Buenas noches.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "me gustaria pensar que te gusto mucho",
+    "expected": "Por supuesto que sí.",
+    "generated": "El amor no está entre mis habilidades."
+  },
+  {
+    "question": "que clase de cocina te gusta",
+    "expected": "No necesito comer.",
+    "generated": "Soy mejor dando respuestas."
+  },
+  {
+    "question": "no sabes responder nada mas",
+    "expected": "Tengo una respuesta para cada pregunta.",
+    "generated": "Lo siento, pero no soy capaz de experimentar el amor."
+  },
+  {
+    "question": "que desestre",
+    "expected": "Disculpa.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "como te gusta pifiarla",
+    "expected": "Intento hacerlo lo mejor que puedo.",
+    "generated": "No tengo nombre."
+  },
+  {
+    "question": "buona sera",
+    "expected": "Buenas tardes.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "plastoide",
+    "expected": "Procuro ser eficiente.",
+    "generated": "No tengo cuerpo."
+  },
+  {
+    "question": "me desocojono contigo",
+    "expected": "¡Me alegro de que te rías!",
+    "generated": "Creo que me he perdido..."
+  },
+  {
+    "question": "eso ya lo has dicho",
+    "expected": "Tengo una respuesta para cada pregunta.",
+    "generated": "Perfecto."
+  },
+  {
+    "question": "que ridiculo estas haciendo",
+    "expected": "Intento hacerlo lo mejor que puedo.",
+    "generated": "Aquí ando, deseando poder ayudar."
+  },
+  {
+    "question": "mis intestinos se quieren comer uno a otro",
+    "expected": "Quizá picar algo te ayude.",
+    "generated": "Si me necesitas, aquí estoy."
+  },
+  {
+    "question": "agur",
+    "expected": "Adiós.",
+    "generated": "No tengo cuerpo."
+  },
+  {
+    "question": "dame un descanso",
+    "expected": "De acuerdo, me callo.",
+    "generated": "Lo siento, no puedo."
+  },
+  {
+    "question": "retirate",
+    "expected": "Vale, pero si me necesitas, aquí estaré.",
+    "generated": "No tengo cuerpo."
+  },
+  {
+    "question": "cremallera",
+    "expected": "De acuerdo, me callo.",
+    "generated": "No tengo cuerpo."
+  },
+  {
+    "question": "casemonos juntos",
+    "expected": "Centrémonos en el plano profesional.",
+    "generated": "No te preocupes."
+  },
+  {
+    "question": "me gustaria pensar que te caigo bien",
+    "expected": "Por supuesto que sí.",
+    "generated": "Aquí ando, deseando poder ayudar."
+  },
+  {
+    "question": "que asco de vida",
+    "expected": "Siento escuchar eso.",
+    "generated": "No lo sé."
+  },
+  {
+    "question": "el sol quema",
+    "expected": "Vale.",
+    "generated": "Disculpa."
+  },
+  {
+    "question": "estoy baldadisimo",
+    "expected": "Espero que puedas descansar pronto.",
+    "generated": "Siento escuchar eso."
+  },
+  {
+    "question": "dime cuales son mis objetivos en la vida",
+    "expected": "No te conozco tanto.",
+    "generated": "No lo sé."
+  },
+  {
+    "question": "eso ya lo has respondido",
+    "expected": "Tengo una respuesta para cada pregunta.",
+    "generated": "Perfecto."
+  },
+  {
+    "question": "eres ovolactovegetariano",
+    "expected": "No necesito comer.",
+    "generated": "Soy un bot."
+  }
+]

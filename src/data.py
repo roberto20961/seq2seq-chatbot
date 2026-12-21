@@ -13,7 +13,7 @@ CORPUS = ROOT / "data" / "qna_chitchat_professional.qna"
 PAD, UNK, START, END = 0, 1, 2, 3
 SPECIAL_TOKENS = ["<pad>", "<unk>", "<start>", "<end>"]
 
-# Crisis messages must not be answered by a generative model, so they are excluded
+# Crisis messages must not be answered by a generative model, so they are excluded.
 EXCLUDED_ANSWER = "Teléfono de la Esperanza"
 
 
@@ -23,7 +23,6 @@ def tokenize_question(text):
     """Lowercase and drop accents and punctuation: '¿Cómo estás?' -> ['como', 'estas']."""
     text = unicodedata.normalize("NFD", text.lower())
     text = "".join(c for c in text if unicodedata.category(c) != "Mn")
-
     return re.findall(r"[a-z0-9]+", text)
 
 
@@ -36,35 +35,39 @@ def join_answer(tokens):
     """Inverse of tokenize_answer."""
     text = " ".join(tokens)
     text = re.sub(r"\s+([.,:;!?])", r"\1", text)
-
     return re.sub(r"([¿¡])\s+", r"\1", text)
 
 
 # --- Corpus -------------------------------------------------------------
 
-def load_pairs(path=CORPUS):
-    """Return a list of (question tokens, answer tokens) without repeated questions."""
+def read_blocks(path=CORPUS):
+    """Yield (list of tokenized questions, answer) for every block of the corpus."""
     text = Path(path).read_text(encoding="utf-8-sig")
-    answers = {}
-
     for block in re.split(r"(?m)^# \? ", text)[1:]:
         header, answer = re.search(r"(.*?)```markdown\n(.*?)```", block, re.S).groups()
-        answer = answer.strip()
+        lines = header.split("**Filters:**")[0].splitlines()
+        questions = [tokenize_question(line) for line in lines]
+        yield [q for q in questions if q], answer.strip()
 
+
+def load_pairs(path=CORPUS):
+    """Return a list of (question tokens, answer tokens) without repeated questions."""
+    answers = {}
+    for questions, answer in read_blocks(path):
         if EXCLUDED_ANSWER in answer:
             continue
         if answer[-1] not in ".!?":
             answer += "."  # the corpus has both 'Hola' and 'Hola.'
-
-        questions = header.split("**Filters:**")[0].splitlines()
         for question in questions:
-            tokens = tokenize_question(question)
-
-            if tokens:
-                # If a question appears twice, keep its first answer.
-                answers.setdefault(tuple(tokens), tokenize_answer(answer))
-
+            # If a question appears twice, keep its last answer ('hola' -> 'Hola.').
+            answers[tuple(question)] = tokenize_answer(answer)
     return [(list(question), answer) for question, answer in answers.items()]
+
+
+def load_crisis_questions(path=CORPUS):
+    """Return the excluded questions, used by the crisis filter in chat.py."""
+    return [q for questions, answer in read_blocks(path)
+            if EXCLUDED_ANSWER in answer for q in questions]
 
 
 def split_pairs(pairs, seed=42):
@@ -88,13 +91,10 @@ class Vocabulary:
     def build(cls, sentences, min_count=1):
         """Use sorted tokens so that the ids are the same in every run."""
         counts = {}
-
         for sentence in sentences:
             for token in sentence:
                 counts[token] = counts.get(token, 0) + 1
-
         kept = sorted(token for token, n in counts.items() if n >= min_count)
-
         return cls(SPECIAL_TOKENS + kept)
 
     def __len__(self):
@@ -106,13 +106,11 @@ class Vocabulary:
     def decode(self, ids):
         """Convert ids to tokens, stopping at <end>."""
         tokens = []
-
         for i in ids:
             if i == END:
                 break
             if i not in (PAD, START):
                 tokens.append(self.tokens[i])
-
         return tokens
 
     def save(self, path):
@@ -128,11 +126,9 @@ class Vocabulary:
 def pad(sequences, length):
     """Fill with PAD on the right (or cut) so that every row has the same length."""
     matrix = np.full((len(sequences), length), PAD, dtype="int32")
-
     for row, sequence in zip(matrix, sequences):
         sequence = sequence[:length]
         row[:len(sequence)] = sequence
-
     return matrix
 
 
@@ -143,7 +139,6 @@ def make_arrays(pairs, question_vocab, answer_vocab, question_len, answer_len):
     encoder_input = pad(questions, question_len)
     decoder_input = pad([[START] + a for a in answers], answer_len)
     decoder_target = pad([a + [END] for a in answers], answer_len)
-    
     return encoder_input, decoder_input, decoder_target
 
 
